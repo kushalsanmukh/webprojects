@@ -1,0 +1,109 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e8f0f7;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #ffffff;
+    background-color: #2f4f6f;
+    text-align: center;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #243b53;
+    background-color: #cddfea;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+p {
+    font-size: 16px;
+    color: #333333;
+    background-color: #f7fafc;
+    padding: 10px;
+    border-radius: 5px;
+    line-height: 1.6;
+}
+
+ul {
+    background-color: #dce8f2;
+    padding: 20px 40px;
+    border-radius: 5px;
+}
+
+ol {
+    background-color: #e3edf5;
+    padding: 20px 40px;
+    border-radius: 5px;
+}
+
+li {
+    margin: 8px;
+    color: #333333;
+}
+
+a {
+    color: #245b8a;
+    background-color: #ffffff;
+    padding: 8px;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ffffff;
+    background-color: #2f4f6f;
+}
+
+form {
+    background-color: #d9e7f2;
+    padding: 25px;
+    width: 400px;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+label {
+    font-weight: bold;
+    color: #243b53;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    box-sizing: border-box;
+    background-color: #ffffff;
+    border: 1px solid #9fb3c8;
+    border-radius: 4px;
+}
+
+input[type="radio"] {
+    width: auto;
+}
+
+input[type="submit"],
+input[type="reset"] {
+    width: 48%;
+    padding: 10px;
+    background-color: #2f4f6f;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #1f3c5b;
+}
+
+hr {
+    margin: 30px 0;
+    border: 1px solid #b8c8d8;
+}
